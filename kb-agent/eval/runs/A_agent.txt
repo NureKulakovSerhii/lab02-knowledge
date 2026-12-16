@@ -1,0 +1,15 @@
+
+STEP 1
+  ACTION:      search_knowledge {'query': 'PostgreSQL рівень ізоляції за замовчуванням'}
+  DECISION:    Пошук інформації про дефолтний рівень ізоляції транзакцій у PostgreSQL.
+  OBSERVATION: <fragment source="[[Рівні ізоляції#Ключові положення]]" path="Транзакції й ізоляція/Рівні ізоляції.md" distanc ... (1915 chars)
+
+STEP 2
+  ACTION:      finish {'answer': 'У PostgreSQL за замовчуванням діє рівень ізоляції Read Committed, за якого кожен запит бачить лише ті дані, які були підтверджені до його початку [[Рівні ізоляції#Ключові положення]].'}
+  DECISION:    Отримана відповідь повністю покриває запитання користувача.
+
+FINAL ANSWER:
+У PostgreSQL за замовчуванням діє рівень ізоляції Read Committed, за якого кожен запит бачить лише ті дані, які були підтверджені до його початку [[Рівні ізоляції#Ключові положення]].
+
+[agent] steps: 2, LLM calls: 2, embedding calls: 1, stop: finish, time: 14.45 s
+trace saved: traces/trace_20261215_220438.json

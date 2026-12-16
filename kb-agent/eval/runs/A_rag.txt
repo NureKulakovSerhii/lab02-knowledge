@@ -1,0 +1,3 @@
+У PostgreSQL за замовчуванням діє рівень ізоляції Read Committed [[Рівні ізоляції#Ключові положення]].
+
+[rag] LLM calls: 1, embedding calls: 1, time: 7.87 s
